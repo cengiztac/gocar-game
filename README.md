@@ -14,3 +14,5 @@ Une première énigme jouable, en français et néerlandais. La langue, les vies
 ## Déploiement sur Vercel
 
 Importer le dépôt Git dans Vercel. Le projet utilise le framework Vite : la commande de build est `npm run build` et le dossier publié est `dist`. Aucune variable d'environnement n'est nécessaire pour ce prototype.
+
+Le site demande aux moteurs de recherche de ne pas l'indexer (`noindex, nofollow`). Cela ne restreint pas l'accès au site et ne garantit pas la désindexation par tous les moteurs.
